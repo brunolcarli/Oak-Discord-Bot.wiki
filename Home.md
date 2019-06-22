@@ -1,0 +1,26 @@
+<table align="center"><tr><td align="center" width="9999">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRejczcPLNHPb4_UAPOEj9jpi3irx7o35Wkk11DQXpOKVI39ENPIg" align="center" width="150" alt="Project icon">
+
+# ABP Oak Discord Bot docs and guides
+
+PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
+
+</td></tr></table>
+
+## Índice
+
+- Comandos:
+    * [help]()
+    * [ability]()
+    * [dex]()
+    * [item]()
+    * [leaders]()
+    * [regras_liga]()
+
+## Wiki Changelog
+
+| Data       | Nome                              | Descrição                 | Versão do documento |
+|------------|-----------------------------------|---------------------------|---------------------|
+| 22/06/2019 | Bruno L. Carli (whisperingForest) | Adiciona Wiki do projeto. | 0.1                 |
+
