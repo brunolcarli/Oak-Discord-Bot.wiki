@@ -13,7 +13,7 @@ PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
 - Comandos:
     * [help](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Help-Command)
     * [ability](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/ability-command)
-    * [dex]()
+    * [dex](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/dex-command)
     * [item]()
     * [leaders]()
     * [regras_liga]()
