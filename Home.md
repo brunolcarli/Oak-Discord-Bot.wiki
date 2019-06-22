@@ -9,7 +9,7 @@ PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
 </td></tr></table>
 
 [Oak](https://bulbapedia.bulbagarden.net/wiki/Professor_Oak) é um Bot com propósito de auxiliar na liga da [ABP](https://www.facebook.com/groups/abpbr/) através do [Discord](https://discordapp.com/).
-
+Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habilidades, moves, etc. são oriundos de API's externas. Os dados são capturados via requisições web e apresentados pelo Bot na interface do Discord.
 
 ## Índice
 
@@ -20,7 +20,9 @@ PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
     * [item](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/item-command)
     * [leaders](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leaders-command)
     * [regras_liga](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/regras_liga-command)
-
+-  APIs externas:
+    * [Poke API](https://pokeapi.co/)
+    * [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
 ## Wiki Changelog
 
 | Data       | Nome                              | Descrição                 | Versão do documento |
