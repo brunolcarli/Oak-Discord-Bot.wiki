@@ -8,6 +8,9 @@ PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
 
 </td></tr></table>
 
+[Oak](https://bulbapedia.bulbagarden.net/wiki/Professor_Oak) é um Bot com propósito de auxiliar na liga da [ABP](https://www.facebook.com/groups/abpbr/) através do [Discord](https://discordapp.com/).
+
+
 ## Índice
 
 - Comandos:
