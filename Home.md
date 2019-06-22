@@ -11,7 +11,7 @@ PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
 ## Índice
 
 - Comandos:
-    * [help]()
+    * [help](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Help-Command)
     * [ability]()
     * [dex]()
     * [item]()
