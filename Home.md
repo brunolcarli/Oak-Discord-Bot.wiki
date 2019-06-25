@@ -8,14 +8,14 @@ PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
 
 </td></tr></table>
 
-[Oak](https://bulbapedia.bulbagarden.net/wiki/Professor_Oak) é um Bot com propósito de auxiliar na liga da [ABP](https://www.facebook.com/groups/abpbr/) através do [Discord](https://discordapp.com/).
+[Oak](https://bulbapedia.bulbagarden.net/wiki/Professor_Oak) (Homenagem ao personagem criado pelos desenvolvedores originais de Pokémon) é um Bot com propósito de auxiliar na liga da [ABP](https://www.facebook.com/groups/abpbr/) através do [Discord](https://discordapp.com/).
 Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habilidades, moves, etc. são oriundos de API's externas. Os dados são capturados via requisições web e apresentados pelo Bot na interface do Discord.
 
 ## Índice
 
 - Sistema
-    * [Arquitetura]()
-    * [Tecnologias]()
+    * [Arquitetura](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Arquitetura)
+    * [Tecnologias]() `to-do`
 
 - Comandos:
     * [help](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Help-Command)
@@ -30,8 +30,10 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
     * [Poke API](https://pokeapi.co/)
     * [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
 ## Wiki Changelog
+    * [Lisa API](https://github.com/brunolcarli/lisa)
 
-| Data       | Nome                              | Descrição                 | Versão do documento |
-|------------|-----------------------------------|---------------------------|---------------------|
-| 22/06/2019 | Bruno L. Carli (whisperingForest) | Adiciona Wiki do projeto. | 0.1                 |
+| Data | Nome | Descrição | Versão do documento |
+|------------|----------------|---------------------------------|---------------------|
+| 22/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0 |
+| 25/06/2019 | Bruno L. Carli | Adiciona página de arquitetura. | 0.1 |
 
