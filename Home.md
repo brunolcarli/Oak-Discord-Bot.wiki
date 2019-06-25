@@ -13,6 +13,10 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
 
 ## Índice
 
+- Sistema
+    * [Arquitetura]()
+    * [Tecnologias]()
+
 - Comandos:
     * [help](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Help-Command)
     * [ability](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/ability-command)
