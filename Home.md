@@ -29,8 +29,11 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
 -  APIs externas:
     * [Poke API](https://pokeapi.co/)
     * [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
-## Wiki Changelog
     * [Lisa API](https://github.com/brunolcarli/lisa)
+
+
+## Wiki Changelog
+    
 
 | Data | Nome | Descrição | Versão do documento |
 |------------|----------------|---------------------------------|---------------------|
