@@ -31,6 +31,7 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
     * [trainer](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Trainer-Query-by-name)
     * [league_leaders](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/League-Leaders)
     * [leader](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Leader-query-by-name)
+    * [leader_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leader-register)
 -  APIs externas:
     * [Poke API](https://pokeapi.co/)
     * [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
