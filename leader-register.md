@@ -26,5 +26,5 @@ Este comando somente pode ser utilizado por um `ADM`
 ```
 
 ```
-/leader_register red champuion
+/leader_register red champion
 ```
