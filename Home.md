@@ -33,6 +33,7 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
     * [leader](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Leader-query-by-name)
     * [leader_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leader-register)
     * [battle_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/battle-register)
+    * [add_badge](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Give-badge-to-trainer)
 -  APIs externas:
     * [Poke API](https://pokeapi.co/)
     * [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
@@ -46,4 +47,5 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
 |------------|----------------|---------------------------------|---------------------|
 | 22/06/2019 | Bruno L. Carli | Adiciona Wiki do projeto. | 0.0 |
 | 25/06/2019 | Bruno L. Carli | Adiciona página de arquitetura. | 0.1 |
+| 28/06/2019 | Bruno L. Carli | Adiciona novos comandos | 0.2 |
 
