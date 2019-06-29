@@ -13,31 +13,38 @@ Todos os dados de Pokémon que compreendem os comandos da PokeDex, itens, habili
 
 ## Índice
 
-- Sistema
-    * [Arquitetura](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Arquitetura)
-    * [Tecnologias]() `to-do`
+* **Sistema**
+    - [Arquitetura](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Arquitetura)
+    - [Tecnologias]() `to-do`
 
-- Comandos:
-    * [help](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Help-Command)
-    * [ability](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/ability-command)
-    * [dex](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/dex-command)
-    * [item](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/item-command)
-    * [leaders](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leaders-command)
-    * [regras_liga](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/regras_liga-command)
-    * [quotes](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/quoting)
-    * [random_pokemon](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/random_pokemon-command)
-    * [trainer_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Trainer-Register)
-    * [league_trainers](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/League-Trainers)
-    * [trainer](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Trainer-Query-by-name)
-    * [league_leaders](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/League-Leaders)
-    * [leader](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Leader-query-by-name)
-    * [leader_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leader-register)
-    * [battle_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/battle-register)
-    * [add_badge](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Give-badge-to-trainer)
--  APIs externas:
-    * [Poke API](https://pokeapi.co/)
-    * [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
-    * [Lisa API](https://github.com/brunolcarli/lisa)
+* **Comandos**:
+    - *Comandos de uso comum*:
+        * [help](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Help-Command)
+        * [ability](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/ability-command)
+        * [dex](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/dex-command)
+        * [item](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/item-command)
+        * [leaders](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leaders-command)
+        * [regras_liga](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/regras_liga-command)
+        * [quotes](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/quoting)
+        * [random_pokemon](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/random_pokemon-command)
+        * [league_trainers](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/League-Trainers)
+        * [trainer](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Trainer-Query-by-name)
+        * [league_leaders](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/League-Leaders)
+        * [leader](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Leader-query-by-name)
+        * [score](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Score-Board)
+
+    - *Comandos para Gym Leaders e Elite Fours*:
+        * [battle_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/battle-register)
+        * [add_badge](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Give-badge-to-trainer)
+
+    - *Comandos administrativos*:
+        * [trainer_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/Trainer-Register)
+        * [leader_register](https://github.com/brunolcarli/Oak-Discord-Bot/wiki/leader-register)
+
+*  **APIs externas**:
+    - [Poke API](https://pokeapi.co/)
+    - [Fraquezas e Resistências](https://raw.githubusercontent.com/pokeweak/pokeweak.github.io/master/pokemon.json)
+    - [Lisa API](https://github.com/brunolcarli/lisa)
 
 
 ## Wiki Changelog
