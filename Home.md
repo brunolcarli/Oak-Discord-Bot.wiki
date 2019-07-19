@@ -4,6 +4,8 @@
 
 # ABP Oak Discord Bot docs and guides
 
+[![Generic badge](https://img.shields.io/badge/BOT-Discord-purple.svg)]()
+
 PokeBot auxiliar da Arena de Batalhas Pokémon utilizado no Discord
 
 </td></tr></table>
