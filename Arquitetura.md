@@ -6,4 +6,4 @@ O diagrama de caso de uso a seguir ilustra a arquitetura básica que o sistema u
 
 ![](https://uploaddeimagens.com.br/images/002/405/916/full/OAKARCH_uc.png?1570568593)
 
-Determinados comandos podem solicitar dados que serão processados pelo próprio bot e devolvidos à interface do Discord. Comandos que armazenam informações (como o `/quote`) são encaminhados à API [Star Destroyer](https://github.com/brunolcarli/star-destroyera) onde os dados são processados e armazenados.
+Determinados comandos podem solicitar dados que serão processados pelo próprio bot e devolvidos à interface do Discord. Comandos que armazenam informações (como o `/quote`) são encaminhados à API [Star Destroyer](https://github.com/brunolcarli/star-destroyer) onde os dados são processados e armazenados.
